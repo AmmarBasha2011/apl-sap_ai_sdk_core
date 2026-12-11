@@ -1,0 +1,20 @@
+{
+  "name": "sap_ai_sdk_core",
+  "package": "sap-ai-sdk-core",
+  "version": "1.0.0",
+  "title": "مكتبة sap_ai_sdk_core للغة APL",
+  "description": "مكتبة ai_core_sdk للغة APL. كلمات عربية للغة APL تلف حزمة ai_core_sdk.",
+  "entry": "sap_ai_sdk_core_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sap-ai-sdk-core"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sap_ai_sdk_core"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sap_ai_sdk_core"
+}
